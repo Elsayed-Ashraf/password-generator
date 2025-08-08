@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/master.css" />
+    <title>password generator</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>pass generator</h1>
+      <form>
+        <input id="input" class="input" type="text" />
+        <span></span>
+        <h2>password length</h2>
+        <input
+          style="color: brown"
+          id="range"
+          class="input"
+          type="range"
+          step="1"
+          min="8"
+          max="16"
+          value="8"
+        />
+        <h2>pass setting</h2>
+        <div class="check-boxes">
+          <div class="checkbox">
+            <input type="checkbox" id="lowercase" />
+            <label for="lowercase">lowercase</label>
+          </div>
+          <div class="checkbox">
+            <input type="checkbox" id="uperercase" />
+            <label for="uperercase">uperercase</label>
+          </div>
+          <div class="checkbox">
+            <input type="checkbox" id="number" />
+            <label for="number">number</label>
+          </div>
+          <div class="checkbox">
+            <input type="checkbox" id="symbole" />
+            <label for="symbole">symbole</label>
+          </div>
+        </div>
+        <input class="button" type="button" value="genetate password" />
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
